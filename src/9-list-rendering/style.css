@@ -1,0 +1,11 @@
+main ul {
+  list-style: none;
+}
+
+main .item svg {
+  color: red;
+  /* outline: none; */
+}
+main .item svg:hover {
+  color: rgb(123, 123, 211);
+}
